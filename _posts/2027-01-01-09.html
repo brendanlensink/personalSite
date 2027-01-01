@@ -96,6 +96,17 @@ one-blurb: >
     --text-detail: #63390f;
     --theme-primary: #85490f;
   }
+
+  /* keep blurbs the same width as the covers */
+  .album-blurb {
+    max-width: 500px;
+  }
+
+  @media (max-width: 600px) {
+    .album-blurb {
+      width: 95%;
+    }
+  }
 </style>
 
 <div class="container">
